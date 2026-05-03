@@ -1,0 +1,9 @@
+Indian House Rent Analysis - Final Report
+=========================================
+Cities: Mumbai, Bangalore, Delhi, Chennai, Hyderabad, Kolkata
+Total Listings Analyzed: 4731
+
+Model Performance:
+- RMSE: Rs.24563.39
+- MAE: Rs.11022.88
+- R2 Score: 0.7259
